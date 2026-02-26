@@ -1,0 +1,12 @@
+def ia(msg):
+    msg = msg.lower()
+    if "olá" in msg:
+        return "Olá! Sou uma IA criada no Android 🤖📱"
+    elif "nome" in msg:
+        return "Ainda não tenho nome, quer me dar um?"
+    else:
+        return "Estou aprendendo com você!"
+
+while True:
+    texto = input("Você: ")
+    print("IA:", ia(texto))
